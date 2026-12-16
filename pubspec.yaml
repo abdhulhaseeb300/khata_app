@@ -1,0 +1,46 @@
+name: khata_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  drift: ^2.18.0
+  sqlite3_flutter_libs: ^0.5.20
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  url_launcher: ^6.3.0
+  flutter_contacts: ^1.1.7+1
+  flutter_launcher_icons: ^0.13.1
+  image_picker: ^1.1.2
+  cupertino_icons: ^1.0.8
+  local_auth: ^2.3.0
+  shared_preferences: ^2.2.2
+  package_info_plus: ^8.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  drift_dev: ^2.18.0
+  build_runner: ^2.4.9
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Uncomment or add your assets directory if needed
+  # assets:
+  #   - assets/app_icon.png
+
+# --- App Logo Generator Configuration ---
+flutter_launcher_icons:
+  image_path: "assets/logo.png"
+  android: true
+  ios: true
+#  adaptive_icon_background: "#FFFFFF"
